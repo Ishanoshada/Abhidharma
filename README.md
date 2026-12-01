@@ -284,6 +284,12 @@ The initial doctrinal map is based on the two user-provided Sinhala books by Rē
 
 For checking primary texts, see the [Chaṭṭha Saṅgāyana Pāli Tipiṭaka](https://www.tipitaka.org/) and [SuttaCentral's Pāli texts and translations](https://suttacentral.net/). The book's terminology and teaching sequence are prioritised. Some implementation details are explicitly marked as simplifications where a complete rule table would be required. The package can contain mistakes and is not a substitute for studying the original texts with a qualified teacher.
 
+## Credits
+
+- **Dhamma inspiration:** Lord Gautama Buddha and the Theravāda teachings preserved in the Pāli Tipiṭaka. This software is a modern educational aid, not a canonical text or an endorsement by the Buddha or the Tipiṭaka tradition.
+- **Source-text inspiration:** Venerable Rērukāne Candavimala Thero, a Sri Lankan Buddhist monk, especially *Abhidharmaye Mūlika Karuṇu* and *Abhidharma Mārga*.
+- **Coded by:** Ishan Oshada.
+
 ## Development
 
 ```bash

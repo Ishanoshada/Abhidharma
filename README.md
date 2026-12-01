@@ -6,13 +6,25 @@
 
 ## Install
 
+Install the published package from PyPI:
+
 ```bash
-python -m pip install -e ".[cli]"
-# or, after publication:
 python -m pip install abhidharma
 ```
 
-No runtime dependencies are required. Install the `cli` extra for the polished Rich terminal UI.
+For the Rich-enhanced terminal UI, install the optional CLI extra:
+
+```bash
+python -m pip install "abhidharma[cli]"
+```
+
+To install from a local source checkout instead:
+
+```bash
+python -m pip install -e ".[cli]"
+```
+
+The base package has no required runtime dependencies; Rich is optional.
 
 ## Quick start — Python API
 

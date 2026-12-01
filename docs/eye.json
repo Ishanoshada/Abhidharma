@@ -1,0 +1,215 @@
+{
+  "title": "Pañcadvāra Cakkhu-vīthi (teaching pattern)",
+  "door": "cakkhu / eye",
+  "object_name": "blue lotus",
+  "title_singlish": "Panchadwara Chakkhu citta-vithi (igena ganeeme udaharanaya)",
+  "door_singlish": "Chakkhu dwaraya",
+  "object_name_singlish": null,
+  "moments": [
+    {
+      "index": 1,
+      "name": "atīta-bhavaṅga",
+      "pali": "Atīta-bhavaṅga",
+      "english": "Past life-continuum",
+      "singlish": "Athitha bhawanga chiththaya",
+      "function": "Past bhavaṅga",
+      "object_name": "blue lotus",
+      "category": "background",
+      "note": ""
+    },
+    {
+      "index": 2,
+      "name": "bhavaṅga-calana",
+      "pali": "Bhavaṅga-calana",
+      "english": "Vibration of life-continuum",
+      "singlish": "Bhawanga chalanaya",
+      "function": "Vibration",
+      "object_name": "blue lotus",
+      "category": "background",
+      "note": ""
+    },
+    {
+      "index": 3,
+      "name": "bhavaṅgupaccheda",
+      "pali": "Bhavaṅgupaccheda",
+      "english": "Arrest of life-continuum",
+      "singlish": "Bhawanga upachchhedhaya",
+      "function": "Arrest",
+      "object_name": "blue lotus",
+      "category": "background",
+      "note": ""
+    },
+    {
+      "index": 4,
+      "name": "pañcadvārāvajjana",
+      "pali": "Pañcadvārāvajjana",
+      "english": "Five-door adverting",
+      "singlish": "Panchadwarawajjanaya",
+      "function": "Adverting",
+      "object_name": "blue lotus",
+      "category": "door",
+      "note": ""
+    },
+    {
+      "index": 5,
+      "name": "cakkhuviññāṇa",
+      "pali": "Cakkhuviññāṇa",
+      "english": "Eye-consciousness",
+      "singlish": "Chakkhu vinnanaya",
+      "function": "Sense consciousness",
+      "object_name": "blue lotus",
+      "category": "sense",
+      "note": ""
+    },
+    {
+      "index": 6,
+      "name": "sampaṭicchana",
+      "pali": "Sampaṭicchana",
+      "english": "Receiving consciousness",
+      "singlish": "Sampatichchanaya",
+      "function": "Receiving",
+      "object_name": "blue lotus",
+      "category": "cognitive",
+      "note": ""
+    },
+    {
+      "index": 7,
+      "name": "santīraṇa",
+      "pali": "Santīraṇa",
+      "english": "Investigating consciousness",
+      "singlish": "Santhiranaya",
+      "function": "Investigating",
+      "object_name": "blue lotus",
+      "category": "cognitive",
+      "note": ""
+    },
+    {
+      "index": 8,
+      "name": "votthapana",
+      "pali": "Votthapana",
+      "english": "Determining consciousness",
+      "singlish": "Votthapanaya",
+      "function": "Determining",
+      "object_name": "blue lotus",
+      "category": "cognitive",
+      "note": ""
+    },
+    {
+      "index": 9,
+      "name": "javana",
+      "pali": "Javana",
+      "english": "Impulsion",
+      "singlish": "Javana chiththaya",
+      "function": "Javana 1/7",
+      "object_name": "blue lotus",
+      "category": "javana",
+      "note": "KUSALA scenario; root/feeling supplied by caller (upekkha)"
+    },
+    {
+      "index": 10,
+      "name": "javana",
+      "pali": "Javana",
+      "english": "Impulsion",
+      "singlish": "Javana chiththaya",
+      "function": "Javana 2/7",
+      "object_name": "blue lotus",
+      "category": "javana",
+      "note": "KUSALA scenario; root/feeling supplied by caller (upekkha)"
+    },
+    {
+      "index": 11,
+      "name": "javana",
+      "pali": "Javana",
+      "english": "Impulsion",
+      "singlish": "Javana chiththaya",
+      "function": "Javana 3/7",
+      "object_name": "blue lotus",
+      "category": "javana",
+      "note": "KUSALA scenario; root/feeling supplied by caller (upekkha)"
+    },
+    {
+      "index": 12,
+      "name": "javana",
+      "pali": "Javana",
+      "english": "Impulsion",
+      "singlish": "Javana chiththaya",
+      "function": "Javana 4/7",
+      "object_name": "blue lotus",
+      "category": "javana",
+      "note": "KUSALA scenario; root/feeling supplied by caller (upekkha)"
+    },
+    {
+      "index": 13,
+      "name": "javana",
+      "pali": "Javana",
+      "english": "Impulsion",
+      "singlish": "Javana chiththaya",
+      "function": "Javana 5/7",
+      "object_name": "blue lotus",
+      "category": "javana",
+      "note": "KUSALA scenario; root/feeling supplied by caller (upekkha)"
+    },
+    {
+      "index": 14,
+      "name": "javana",
+      "pali": "Javana",
+      "english": "Impulsion",
+      "singlish": "Javana chiththaya",
+      "function": "Javana 6/7",
+      "object_name": "blue lotus",
+      "category": "javana",
+      "note": "KUSALA scenario; root/feeling supplied by caller (upekkha)"
+    },
+    {
+      "index": 15,
+      "name": "javana",
+      "pali": "Javana",
+      "english": "Impulsion",
+      "singlish": "Javana chiththaya",
+      "function": "Javana 7/7",
+      "object_name": "blue lotus",
+      "category": "javana",
+      "note": "KUSALA scenario; root/feeling supplied by caller (upekkha)"
+    },
+    {
+      "index": 16,
+      "name": "tadārammaṇa",
+      "pali": "Tadārammaṇa",
+      "english": "Registration",
+      "singlish": "Thadarammana chiththaya",
+      "function": "Registration 1/2",
+      "object_name": "blue lotus",
+      "category": "registration",
+      "note": "Included in this illustrative full-strength pattern; not universal"
+    },
+    {
+      "index": 17,
+      "name": "tadārammaṇa",
+      "pali": "Tadārammaṇa",
+      "english": "Registration",
+      "singlish": "Thadarammana chiththaya",
+      "function": "Registration 2/2",
+      "object_name": "blue lotus",
+      "category": "registration",
+      "note": "Included in this illustrative full-strength pattern; not universal"
+    },
+    {
+      "index": 18,
+      "name": "bhavaṅga-return",
+      "pali": "Bhavaṅga",
+      "english": "Return to life-continuum",
+      "singlish": "Nawatha bhawanga thathwayata pathweema",
+      "function": "Resume bhavaṅga",
+      "object_name": "blue lotus",
+      "category": "background",
+      "note": ""
+    }
+  ],
+  "assumptions": [
+    "Illustrative full-strength eye sense-door sequence based on Abhidharma Mārga.",
+    "Seven javana moments and two registration moments are shown as the standard teaching pattern.",
+    "Other object-strength classes and exceptions are not inferred by this simplified builder.",
+    "Javana class 'kusala' and feeling 'upekkha' are scenario inputs, not a moral judgement."
+  ],
+  "assumptions_singlish": null
+}

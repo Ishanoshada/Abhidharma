@@ -1,0 +1,132 @@
+{
+  "roots": {
+    "lobha": {
+      "pali": "Lobha",
+      "english": "Greed / attachment",
+      "singlish": "Aasava saha allaganeema"
+    },
+    "dosa": {
+      "pali": "Dosa",
+      "english": "Aversion / ill will",
+      "singlish": "Dveshaya saha prathighaya"
+    },
+    "moha": {
+      "pali": "Moha",
+      "english": "Delusion / not-knowing",
+      "singlish":       "Mohaya, therum noganeema"
+    },
+    "alobha": {
+      "pali": "Alobha",
+      "english": "Non-greed / letting go",
+      "singlish": "Alobha, allaganeemen midima"
+    },
+    "adosa": {
+      "pali": "Adosa",
+      "english": "Non-aversion / goodwill",
+      "singlish": "Adosa, maithriya"
+    },
+    "amoha": {
+      "pali": "Amoha",
+      "english": "Non-delusion / wisdom",
+      "singlish": "Amoha, pragnawa"
+    }
+  },
+  "moments": {
+    "atīta-bhavaṅga": [
+      "Atīta-bhavaṅga",
+      "Past life-continuum",
+      "Athitha bhawanga chiththaya",
+      "The preceding bhavaṅga moment"
+    ],
+    "bhavaṅga-calana": [
+      "Bhavaṅga-calana",
+      "Vibration of life-continuum",
+      "Bhawanga chalanaya",
+      "The life-continuum is disturbed by the object"
+    ],
+    "bhavaṅgupaccheda": [
+      "Bhavaṅgupaccheda",
+      "Arrest of life-continuum",
+      "Bhawanga upachchhedhaya",
+      "The bhavaṅga stream is interrupted for the process"
+    ],
+    "pañcadvārāvajjana": [
+      "Pañcadvārāvajjana",
+      "Five-door adverting",
+      "Panchadwarawajjanaya",
+      "Turns toward the sense object"
+    ],
+    "cakkhuviññāṇa": [
+      "Cakkhuviññāṇa",
+      "Eye-consciousness",
+      "Chakkhu vinnanaya",
+      "Sees the visible object"
+    ],
+    "sotaviññāṇa": [
+      "Sotaviññāṇa",
+      "Ear-consciousness",
+      "Sota vinnanaya",
+      "Hears the sound object"
+    ],
+    "ghānaviññāṇa": [
+      "Ghānaviññāṇa",
+      "Nose-consciousness",
+      "Ghana vinnanaya",
+      "Smells the odour object"
+    ],
+    "jivhāviññāṇa": [
+      "Jivhāviññāṇa",
+      "Tongue-consciousness",
+      "Jivha vinnanaya",
+      "Tastes the flavour object"
+    ],
+    "kāyaviññāṇa": [
+      "Kāyaviññāṇa",
+      "Body-consciousness",
+      "Kaya vinnanaya",
+      "Experiences the tangible object"
+    ],
+    "sampaṭicchana": [
+      "Sampaṭicchana",
+      "Receiving consciousness",
+      "Sampatichchanaya",
+      "Receives the object"
+    ],
+    "santīraṇa": [
+      "Santīraṇa",
+      "Investigating consciousness",
+      "Santhiranaya",
+      "Investigates the object"
+    ],
+    "votthapana": [
+      "Votthapana",
+      "Determining consciousness",
+      "Votthapanaya",
+      "Determines the object"
+    ],
+    "javana": [
+      "Javana",
+      "Impulsion",
+      "Javana chiththaya",
+      "The impulsion phase; repeated seven times in this template"
+    ],
+    "tadārammaṇa": [
+      "Tadārammaṇa",
+      "Registration",
+      "Thadarammana chiththaya",
+      "Registers the object where applicable"
+    ],
+    "manodvārāvajjana": [
+      "Manodvārāvajjana",
+      "Mind-door adverting",
+      "Manodwarawajjanaya",
+      "Turns toward a mental object"
+    ],
+    "bhavaṅga-return": [
+      "Bhavaṅga",
+      "Return to life-continuum",
+      "Nawatha bhawanga thathwayata pathweema",
+      "The process ends and bhavaṅga resumes"
+    ]
+  }
+}

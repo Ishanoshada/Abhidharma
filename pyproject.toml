@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "abhidharma"
-version = "0.1.0"
+version = "0.1.1"
 description = "An educational Abhidhamma mind-process and kamma simulation toolkit"
 readme = "README.md"
 requires-python = ">=3.9"
@@ -34,3 +34,7 @@ abhidharma = "abhidharma.cli:main"
 [tool.setuptools.packages.find]
 where = ["."]
 include = ["abhidharma*"]
+
+# ✅ Ensure every JSON under abhidharma/data/ is shipped with the wheel
+[tool.setuptools.package-data]
+abhidharma = ["data/*.json"]

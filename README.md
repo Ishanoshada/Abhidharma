@@ -310,3 +310,6 @@ abhidharma
 ```
 
 MIT License. See `LICENSE`.
+
+![Views](https://dynamic-repo-badges.vercel.app/svg/count/7/Repository%20Views/abhidharma)
+
